@@ -1,6 +1,6 @@
-<h1 align="center">Marco Margarucci</h1>
+<h1 align="left">Marco Margarucci</h1>
 
-<p align="center">
+<p align="left">
   <b>Quantum Computing</b> · <b>Machine Learning</b> · <b>Topological Quantum Computing</b>
 </p>
 
